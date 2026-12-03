@@ -7,6 +7,11 @@ import java.util.List;
 /**
  * Exercise D01 — Boarding queue and last boarded.
  *
+ * <h2>Story</h2>
+ * Aisha is a gate agent. Passengers board in the order they are listed, and when a bag is found on the jet
+ * bridge she needs the last few who boarded, most recent first. Today she reads the boarding sheet
+ * backwards from the bottom, and the departure waits while she does.
+ *
  * <h2>Statement</h2>
  * Passengers board a charter flight in the order of the given list, first in, first out. Return the
  * last {@code n} passengers who boarded, most recent first. The input list must not be modified.

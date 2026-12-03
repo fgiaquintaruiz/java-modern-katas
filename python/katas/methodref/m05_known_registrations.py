@@ -1,5 +1,10 @@
 """Exercise M05 (Python twin), Known registrations.
 
+Story: Lucía runs night dispatch. The handling agent sends the registrations
+expected tonight, and some of them are not ours. She checks each one against
+the fleet register and crosses out the strangers; one slipped through and a
+parking stand was held all night for an aircraft that never came.
+
 Statement: Keep only the registrations present in the given set, in input
 order. The bound method ``known_registrations.__contains__`` as the predicate
 of ``filter`` is REQUIRED; a lambda is not accepted.

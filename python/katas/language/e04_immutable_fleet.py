@@ -1,5 +1,10 @@
 """Exercise E04 (Python twin), Immutable class by hand.
 
+Story: Noor is a junior developer on the dispatch tools. Her fleet object is
+handed to three screens. One of them added an aircraft to the list it was
+given, the other two then showed an aircraft the airline does not own, and a
+customer was quoted for it.
+
 Statement: Make ``Fleet`` immutable and implement ``create``. Changing the list
 passed to the constructor must never change the fleet; ``aircraft`` is a tuple,
 ``by_registration`` is a read-only mapping from registration to aircraft, and

@@ -6,6 +6,11 @@ import java.util.TreeSet;
 /**
  * Exercise M07 — Sorted unique registrations.
  *
+ * <h2>Story</h2>
+ * Ingrid plans maintenance. Inspection stickers are printed one per registration, in order, from a work log
+ * where the same aircraft appears many times. She removes the repeats and sorts by hand; a duplicate got
+ * through and one aircraft was booked into the hangar twice, blocking a slot.
+ *
  * <h2>Statement</h2>
  * Return the distinct registrations in natural order as a {@code TreeSet}. A constructor reference is
  * REQUIRED for the collection supplier; a lambda is not accepted.

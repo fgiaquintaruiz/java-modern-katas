@@ -1,5 +1,10 @@
 """Exercise E02 (Python twin), Closure versus plain nested function.
 
+Story: Noor is a junior developer on the dispatch tools. The fleet office
+service grows in memory until it is restarted every night. Some small helpers
+that look independent are quietly holding on to the whole office that created
+them, and she cannot tell which. Each restart interrupts bookings in progress.
+
 Statement: Given a function, return a ``Shape`` saying whether it holds a hidden
 reference to an enclosing scope, and the names of the variables it captures.
 Use ``FleetOffice.nested()`` and ``FleetOffice.inner()`` to see the two cases:

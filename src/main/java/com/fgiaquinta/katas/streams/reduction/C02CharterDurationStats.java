@@ -8,6 +8,11 @@ import java.util.LongSummaryStatistics;
 /**
  * Exercise C02 — Charter Duration Stats.
  *
+ * <h2>Story</h2>
+ * Lucía runs night dispatch. For crew rostering she needs to know how many charters there are, how many
+ * days they add up to, the shortest, the longest and the average. She works out each figure separately from
+ * the same list, and the roster is published late every week.
+ *
  * <h2>Statement</h2>
  * Given a list of {@link Charter}, compute summary statistics (count, sum, min, average, max) of
  * {@code days()} across all charters in a single pass, returned as a {@link LongSummaryStatistics}.

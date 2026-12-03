@@ -5,6 +5,10 @@ import com.fgiaquinta.katas.domain.Charter
 /**
  * Exercise D10 (Kotlin twin) — Remove while iterating.
  *
+ * Story: Henrik is the finance controller. Charters shorter than a minimum number of days do not belong on
+ * the long-stay billing list, so he strikes them out. His tool either stops with an error halfway or leaves
+ * some short charters behind, and those were invoiced at the wrong tariff.
+ *
  * Statement: Remove from the given mutable list every charter lasting fewer than [minDays] days, in
  * place, and return the same list instance. Charters lasting exactly [minDays] stay, and the order of
  * the survivors does not change.

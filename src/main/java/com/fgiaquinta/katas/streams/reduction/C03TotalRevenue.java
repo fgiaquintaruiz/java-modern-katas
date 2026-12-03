@@ -8,6 +8,11 @@ import java.util.List;
 /**
  * Exercise C03 — Total Revenue.
  *
+ * <h2>Story</h2>
+ * Henrik is the finance controller. At month end he needs the total charter revenue to the cent. The
+ * spreadsheet he inherited gives a figure a few cents away from the ledger, and he cannot close the books
+ * until the two agree.
+ *
  * <h2>Statement</h2>
  * Given a list of {@link Charter}, return the sum of their {@code totalPrice} as a {@link BigDecimal}.
  *

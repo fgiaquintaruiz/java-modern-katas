@@ -1,5 +1,10 @@
 """Exercise E08 (Python twin), Identity versus equality pitfalls.
 
+Story: Noor is a junior developer on the dispatch tools. Two values that print
+exactly the same were treated as different, and the check that compares them
+passed every test on her desk before failing in production. A charter was
+billed twice.
+
 Statement: Fill a ``Results`` by actually comparing, with ``is`` unless the name
 says equal, ints parsed at runtime with ``int("256")``, the literal ``"MAD"``
 against ``"".join(["M", "A", "D"])``, a ``float("nan")``, a ``RouteKey`` and two

@@ -1,5 +1,9 @@
 """Exercise C01 (Python twin), Total Flight Hours.
 
+Story: Ingrid plans maintenance. The regulator wants the total flight hours of
+the fleet in the quarterly return. She adds the logbook figures on a desk
+calculator, and one mistyped digit last quarter brought an audit letter.
+
 Statement: Given a list of Aircraft, return the sum of their ``flight_hours``
 values as a single ``int``. An empty list sums to ``0``.
 

@@ -8,6 +8,11 @@ import java.util.List;
 /**
  * Exercise C05 — Weighted Average Price Per Day.
  *
+ * <h2>Story</h2>
+ * Marco is the revenue analyst. The board wants the average price per charter day, to two decimals. He
+ * averaged each charter's own daily price, a single one-day charter distorted the result, and the board
+ * pack went out with a number he had to correct in front of everyone.
+ *
  * <h2>Statement</h2>
  * Given a list of {@link Charter}, compute the sum of all {@code totalPrice} divided by the sum of
  * all {@code days()}, rounded to scale {@code 2} with {@link java.math.RoundingMode#HALF_UP}. The

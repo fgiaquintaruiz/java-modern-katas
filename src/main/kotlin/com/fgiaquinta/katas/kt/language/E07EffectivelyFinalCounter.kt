@@ -5,6 +5,10 @@ import com.fgiaquinta.katas.domain.Charter
 /**
  * Exercise E07 (Kotlin twin) — Capturing and mutating a local in a lambda.
  *
+ * Story: Noor is a junior developer on the dispatch tools. Her report counts the charters that last at
+ * least a minimum number of days. The counter she updates from inside a small helper is rejected, and she
+ * does not understand why. Finance needs the long-stay discount report this afternoon.
+ *
  * Statement: Count the charters lasting at least [minDays] days with a local `var` that a `forEach`
  * lambda increments. In Java the same code does not compile; here it does.
  *

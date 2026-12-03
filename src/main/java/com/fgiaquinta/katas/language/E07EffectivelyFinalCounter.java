@@ -7,6 +7,11 @@ import java.util.List;
 /**
  * Exercise E07 — Effectively final and lambda capture.
  *
+ * <h2>Story</h2>
+ * Noor is a junior developer on the dispatch tools. Her report counts the charters that last at least a
+ * minimum number of days. The counter she updates from inside a small helper is rejected, and she does not
+ * understand why. Finance needs the long-stay discount report this afternoon.
+ *
  * <h2>Statement</h2>
  * Count the charters lasting at least {@code minDays} days. Do it in one pass with {@code forEach}, not
  * with {@code count()}: a lambda may only capture locals that are final or effectively final, so

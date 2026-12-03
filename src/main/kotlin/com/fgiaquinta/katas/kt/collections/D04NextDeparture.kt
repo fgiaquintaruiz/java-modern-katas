@@ -6,6 +6,10 @@ import java.time.LocalTime
 /**
  * Exercise D04 (Kotlin twin) — Departure neighbours.
  *
+ * Story: Aisha is a gate agent. A passenger arrives at her desk and asks what leaves next and what they
+ * have just missed. The schedule on her screen is in no particular order, so she scans all of it; the queue
+ * grows, and one passenger missed a departure that was ten minutes away.
+ *
  * Statement: Given a departure schedule (departure time to charter, in no particular order) and a time,
  * return a pair (previous, next): the last charter departing strictly before that time and the first
  * charter departing at or after it. Either side is null when there is none.

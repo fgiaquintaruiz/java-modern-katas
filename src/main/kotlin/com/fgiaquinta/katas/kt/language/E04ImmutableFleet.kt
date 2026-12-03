@@ -8,6 +8,10 @@ data class Fleet(val owner: String, val aircraft: List<Aircraft>)
 /**
  * Exercise E04 (Kotlin twin) — Immutable class.
  *
+ * Story: Noor is a junior developer on the dispatch tools. Her fleet object is handed to three screens. One
+ * of them added an aircraft to the list it was given, the other two then showed an aircraft the airline
+ * does not own, and a customer was quoted for it.
+ *
  * Statement: Make [Fleet] immutable and implement [create]. Changing the list passed in, or the list
  * read from `aircraft`, even through a cast to MutableList, must never change the fleet.
  *

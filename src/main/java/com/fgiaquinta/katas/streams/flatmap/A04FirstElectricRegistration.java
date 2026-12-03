@@ -10,6 +10,11 @@ import java.util.Optional;
 /**
  * Exercise A04 — First electric registration.
  *
+ * <h2>Story</h2>
+ * Ingrid plans maintenance. The mobile charging unit has to go to the first electric aircraft on the
+ * inspection round, and she finds it by reading every fleet list from the top, even long after she has
+ * passed it. On the days there is none she has no answer at all, and the round starts late.
+ *
  * <h2>Statement</h2>
  * Given a list of {@link Airport}, scan airports and their fleets in order for the first aircraft
  * whose engine type is {@code ELECTRIC}, and return its registration wrapped in an {@code Optional<String>}.

@@ -7,6 +7,10 @@ import java.util.EnumMap
 /**
  * Exercise D07 (Kotlin twin) — Counts for the categories outside a range.
  *
+ * Story: Marco is the revenue analyst. For a pricing study he sets aside a band of aircraft categories and
+ * needs the count for every category outside it, zeros included. His report silently drops the empty ones,
+ * and the study concluded that a category the airline does offer did not exist.
+ *
  * Statement: Given a list of [Aircraft] and a range of categories [from] to [to] (inclusive, in
  * declaration order), return the aircraft count for every category outside that range. Every such
  * category is a key, in enum order, including those with zero aircraft.

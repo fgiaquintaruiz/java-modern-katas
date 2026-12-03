@@ -10,6 +10,11 @@ import java.util.stream.Collectors;
 /**
  * Exercise B02 — Registrations grouped by city.
  *
+ * <h2>Story</h2>
+ * Lucía runs night dispatch. When a storm closes in on a city she must warn the crew of every aircraft
+ * parked there, and a city may have more than one airport. She merges the lists by hand, and last month one
+ * aircraft was left out in the hail.
+ *
  * <h2>Statement</h2>
  * Given a list of {@link Airport}, return a {@link Map} from each city with at least one aircraft to
  * the list of registrations of all aircraft parked in airports of that city. Airports that share the same

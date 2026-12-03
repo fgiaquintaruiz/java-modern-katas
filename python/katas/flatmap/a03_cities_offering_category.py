@@ -1,5 +1,10 @@
 """Exercise A03 (Python twin), Cities offering a category.
 
+Story: Tomás leads customer care. A customer on the phone wants a given
+category of aircraft and asks which cities can supply one. Tomás scrolls
+through every airport's fleet while the customer holds, and a city with two
+airports comes up twice. Calls drag on and some customers hang up.
+
 Statement: Given a list of Airport and an AircraftCategory, return the set of
 city names of airports that have at least one aircraft of that category in their
 fleet. Two airports sharing the same city collapse into a single entry, since

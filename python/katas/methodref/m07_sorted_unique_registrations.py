@@ -1,5 +1,10 @@
 """Exercise M07 (Python twin), Sorted unique registrations.
 
+Story: Ingrid plans maintenance. Inspection stickers are printed one per
+registration, in order, from a work log where the same aircraft appears many
+times. She removes the repeats and sorts by hand; a duplicate got through and
+one aircraft was booked into the hangar twice, blocking a slot.
+
 Statement: Return the distinct registrations in natural order. Python has no
 ``TreeSet``, so a sorted ``list`` plays its role. Passing the ``set`` class as
 a callable to build the distinct collection is REQUIRED; a lambda is not

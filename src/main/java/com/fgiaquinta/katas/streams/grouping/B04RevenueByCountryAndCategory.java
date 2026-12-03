@@ -10,6 +10,11 @@ import java.util.Map;
 /**
  * Exercise B04 — Revenue grouped by country, then by aircraft category.
  *
+ * <h2>Story</h2>
+ * Henrik is the finance controller. The tax filing needs revenue per country of departure, split by
+ * aircraft category. He builds it from exported charters with manual subtotals, the auditors found two
+ * countries swapped last quarter, and the next deadline is in three days.
+ *
  * <h2>Statement</h2>
  * Given a list of {@link Charter}, return a {@link Map} from the origin airport's country to a nested
  * {@link Map} from {@link AircraftCategory} to the total {@code totalPrice} of charters that picked up

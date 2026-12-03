@@ -1,5 +1,10 @@
 """Exercise A05 (Python twin), Charter extra lines.
 
+Story: Henrik is the finance controller. An invoice must show one line for each
+extra on each charter, and today he retypes them from the booking screen. Last
+month a catering line was left out, the invoice went out wrong and the customer
+disputed the whole bill.
+
 Statement: Given a list of Charter, produce one formatted line per extra
 attached to each charter, using the format ``"<charterId>:<extraName>"``. A
 charter with no extras contributes no lines at all.

@@ -5,6 +5,11 @@ import com.fgiaquinta.katas.domain.Charter;
 /**
  * Exercise E06 — Sealed hierarchy and pattern-matching switch.
  *
+ * <h2>Story</h2>
+ * Noor is a junior developer on the dispatch tools. The departure board builds its status line from the
+ * charter's status: scheduled, delayed or cancelled. When a new kind of status was added last year nobody
+ * updated the text, and the board showed nothing for those flights until passengers complained.
+ *
  * <h2>Statement</h2>
  * Describe a {@link Status} with a switch expression over record patterns and no {@code default} branch.
  * Scheduled gives {@code "Scheduled R1"} (the charter id), Delayed gives {@code "Delayed 15 min"}, or

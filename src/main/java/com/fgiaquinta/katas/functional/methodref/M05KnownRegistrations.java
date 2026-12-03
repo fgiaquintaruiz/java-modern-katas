@@ -6,6 +6,11 @@ import java.util.Set;
 /**
  * Exercise M05 — Known registrations.
  *
+ * <h2>Story</h2>
+ * Lucía runs night dispatch. The handling agent sends the registrations expected tonight, and some of them
+ * are not ours. She checks each one against the fleet register and crosses out the strangers; one slipped
+ * through and a parking stand was held all night for an aircraft that never came.
+ *
  * <h2>Statement</h2>
  * Keep only the registrations present in the given set, in input order. A bound instance method reference
  * on the {@code knownRegistrations} argument is REQUIRED as the predicate; a lambda is not accepted.

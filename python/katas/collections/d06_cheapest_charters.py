@@ -1,5 +1,10 @@
 """Exercise D06 (Python twin), The k cheapest charters.
 
+Story: Tomás leads customer care. A customer wants the few cheapest charters on
+offer, cheapest first. Tomás orders the whole catalogue on a slow terminal
+every time, the call stalls, and by the time he has three options the customer
+has booked elsewhere.
+
 Statement: Return the ``k`` charters with the lowest total price, from
 cheapest to most expensive. If there are fewer than ``k`` charters, all of
 them are returned.

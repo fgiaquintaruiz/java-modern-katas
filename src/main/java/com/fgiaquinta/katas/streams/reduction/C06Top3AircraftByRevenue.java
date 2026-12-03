@@ -7,6 +7,11 @@ import java.util.List;
 /**
  * Exercise C06 — Top 3 Aircraft By Revenue.
  *
+ * <h2>Story</h2>
+ * Marco is the revenue analyst. The owners ask which three aircraft earned the most this year. He adds up
+ * each aircraft's charters by hand and ranks them; two aircraft tied, his list changed order between two
+ * versions of the same report, and the owners now doubt the figures.
+ *
  * <h2>Statement</h2>
  * Given a list of {@link Charter}, group them by aircraft registration, sum the {@code totalPrice} of each
  * aircraft's charters, and return the registrations of the three aircraft with the highest summed revenue,

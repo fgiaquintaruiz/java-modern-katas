@@ -7,6 +7,11 @@ import java.util.List;
 /**
  * Exercise D10 — Remove while iterating.
  *
+ * <h2>Story</h2>
+ * Henrik is the finance controller. Charters shorter than a minimum number of days do not belong on the
+ * long-stay billing list, so he strikes them out. His tool either stops with an error halfway or leaves
+ * some short charters behind, and those were invoiced at the wrong tariff.
+ *
  * <h2>Statement</h2>
  * Remove from the given mutable list every charter lasting fewer than {@code minDays} days, in place,
  * and return the same list instance. Charters lasting exactly {@code minDays} stay, and the order of

@@ -1,5 +1,10 @@
 """Exercise A06 (Python twin), Upgrade candidates.
 
+Story: Tomás leads customer care. When a customer asks for something better
+than the aircraft they chartered, he checks the departure airport's fleet by
+eye for anything of a higher category. He misses options, and upgrades that
+were there to be sold go unsold.
+
 Statement: Given a list of Charter, for each charter consider every aircraft in
 the origin airport's fleet and collect those whose AircraftCategory tier is
 strictly higher than the tier of the aircraft actually chartered, wrapped as

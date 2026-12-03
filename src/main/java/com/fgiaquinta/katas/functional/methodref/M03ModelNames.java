@@ -7,6 +7,11 @@ import java.util.List;
 /**
  * Exercise M03 — Model names.
  *
+ * <h2>Story</h2>
+ * Aisha is a gate agent. The departure board shows the aircraft model for each flight, in schedule order.
+ * She copies the models from the fleet records one by one; a skipped row put the wrong model against three
+ * flights and passengers walked to the wrong stand.
+ *
  * <h2>Statement</h2>
  * Return the model of each aircraft, in input order. An unbound instance method reference (the first
  * argument becomes the receiver) is REQUIRED; a lambda is not accepted.

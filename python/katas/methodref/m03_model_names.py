@@ -1,5 +1,10 @@
 """Exercise M03 (Python twin), Model names.
 
+Story: Aisha is a gate agent. The departure board shows the aircraft model for
+each flight, in schedule order. She copies the models from the fleet records
+one by one; a skipped row put the wrong model against three flights and
+passengers walked to the wrong stand.
+
 Statement: Return the model of each aircraft, in input order.
 ``operator.attrgetter("model")`` as the mapping function is REQUIRED; a lambda
 is not accepted.

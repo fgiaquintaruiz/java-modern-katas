@@ -1,5 +1,10 @@
 """Exercise A04 (Python twin), First electric registration.
 
+Story: Ingrid plans maintenance. The mobile charging unit has to go to the
+first electric aircraft on the inspection round, and she finds it by reading
+every fleet list from the top, even long after she has passed it. On the days
+there is none she has no answer at all, and the round starts late.
+
 Statement: Given a list of Airport, scan airports and their fleets in order for
 the first aircraft whose engine type is ELECTRIC, and return its registration,
 or ``None`` when there is none. The scan must stop logically at the first

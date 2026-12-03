@@ -1,5 +1,10 @@
 """Exercise C04 (Python twin), Longest Charter.
 
+Story: Lucía runs night dispatch. Crew duty limits depend on the longest
+charter on the board, and she finds it by scanning the list. When two are
+equally long the one listed first is the one that counts; last week she picked
+the other and the wrong crew was stood down.
+
 Statement: Given a list of Charter, return the one with the greatest
 ``days()``, or ``None`` when the list is empty. On a tie the first charter in
 encounter order wins.

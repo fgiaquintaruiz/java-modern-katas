@@ -1,5 +1,10 @@
 """Exercise M02 (Python twin), Largest reading.
 
+Story: Ingrid plans maintenance. Each aircraft sends flight-hours readings and
+the next inspection is set by the largest one. She hunts for it by eye, and an
+aircraft that sent no readings at all left her with a blank form and no rule
+for it. An inspection was nearly missed.
+
 Statement: Return the largest flight-hours reading, or ``None`` when there are
 none. The two-argument builtin ``max`` passed as the reducer to
 ``functools.reduce`` is REQUIRED; a lambda is not accepted.

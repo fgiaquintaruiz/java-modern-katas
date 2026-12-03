@@ -1,5 +1,10 @@
 """Exercise E07 (Python twin), Closures that rebind and lambdas in a loop.
 
+Story: Noor is a junior developer on the dispatch tools. Her report counts the
+charters that last at least a minimum number of days. The counter she updates
+from inside a small helper is rejected, and she does not understand why.
+Finance needs the long-stay discount report this afternoon.
+
 Statement: ``count_long_charters`` counts the charters lasting at least
 ``min_days`` days with a nested function ``tally(charter)`` that increments a
 local counter of the enclosing function, called once per charter. Without

@@ -9,6 +9,11 @@ import java.util.SortedSet;
 /**
  * Exercise B06 — Loyalty members' aircraft models, grouped by city, sorted.
  *
+ * <h2>Story</h2>
+ * Tomás leads customer care. Before the loyalty campaign he needs, city by city in alphabetical order, the
+ * aircraft models that loyalty members actually chartered there. He compiles it from old bookings, full of
+ * repeats and with the cities out of order, and the mailing goes out tomorrow.
+ *
  * <h2>Statement</h2>
  * Given a list of {@link Charter}, return a {@link SortedMap} from each origin city to a
  * {@link SortedSet} of the aircraft models chartered there by loyalty-member customers.

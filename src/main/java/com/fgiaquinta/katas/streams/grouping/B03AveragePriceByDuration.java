@@ -8,6 +8,11 @@ import java.util.Map;
 /**
  * Exercise B03 — Average price of long vs. short charters.
  *
+ * <h2>Story</h2>
+ * Marco is the revenue analyst. He wants to know whether long charters earn more on average than short
+ * ones, for a cut-off in days that he keeps changing. Each time he splits a spreadsheet into two piles and
+ * averages them by hand; the pricing review is on Friday and he has no number he trusts.
+ *
  * <h2>Statement</h2>
  * Given a list of {@link Charter} and a minimum number of days {@code minDays}, split charters into
  * "long" (key {@code true}, {@code days() >= minDays}) and "short" (key {@code false}) groups.

@@ -1,5 +1,10 @@
 """Exercise B06 (Python twin), Loyalty members' aircraft models, grouped by city, sorted.
 
+Story: Tomás leads customer care. Before the loyalty campaign he needs, city by
+city in alphabetical order, the aircraft models that loyalty members actually
+chartered there. He compiles it from old bookings, full of repeats and with the
+cities out of order, and the mailing goes out tomorrow.
+
 Statement: Given a list of Charter, return a dict from each origin city to the
 sorted, distinct aircraft models chartered there by loyalty-member customers.
 Keys are in ascending city order and a city whose charters are all by

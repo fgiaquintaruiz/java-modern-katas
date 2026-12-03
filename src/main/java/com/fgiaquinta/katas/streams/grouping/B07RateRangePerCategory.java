@@ -10,6 +10,11 @@ import java.util.Map;
 /**
  * Exercise B07 — Minimum and maximum daily rate per category, in one pass.
  *
+ * <h2>Story</h2>
+ * Marco is the revenue analyst. A customer asks for the lowest and the highest daily rate in each category.
+ * Marco reads the whole rate sheet twice, once for each end, and with the fleet growing every month the
+ * answer takes longer than the customer is willing to wait.
+ *
  * <h2>Statement</h2>
  * Given a list of {@link Aircraft}, return a {@link Map} from each {@link AircraftCategory} present
  * in the list to a {@link RateRange} holding the minimum and maximum {@code dailyRate} in that

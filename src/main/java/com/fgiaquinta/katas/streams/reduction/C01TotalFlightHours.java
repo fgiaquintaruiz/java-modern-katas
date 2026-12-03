@@ -7,6 +7,11 @@ import java.util.List;
 /**
  * Exercise C01 — Total Flight Hours.
  *
+ * <h2>Story</h2>
+ * Ingrid plans maintenance. The regulator wants the total flight hours of the fleet in the quarterly
+ * return. She adds the logbook figures on a desk calculator, and one mistyped digit last quarter brought an
+ * audit letter.
+ *
  * <h2>Statement</h2>
  * Given a list of {@link Aircraft}, return the sum of their {@code flightHours} values as a single
  * {@code long}.

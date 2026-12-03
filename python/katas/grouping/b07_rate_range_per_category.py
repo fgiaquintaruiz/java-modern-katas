@@ -1,5 +1,10 @@
 """Exercise B07 (Python twin), Minimum and maximum daily rate per category, in one pass.
 
+Story: Marco is the revenue analyst. A customer asks for the lowest and the
+highest daily rate in each category. Marco reads the whole rate sheet twice,
+once for each end, and with the fleet growing every month the answer takes
+longer than the customer is willing to wait.
+
 Statement: Given a list of Aircraft, return a dict from each AircraftCategory
 present in the list to a RateRange holding the minimum and maximum
 ``daily_rate`` in that category. Both bounds MUST be computed by visiting each

@@ -5,6 +5,10 @@ import com.fgiaquinta.katas.domain.Airport
 /**
  * Exercise A02 (Kotlin twin) — Distinct features sorted.
  *
+ * Story: Tomás leads customer care. Customers keep asking which onboard features the fleet offers, and the
+ * list he reads from was typed by hand two years ago, with repeats and in no order. Yesterday he promised a
+ * feature that no aircraft has, and the customer cancelled.
+ *
  * Statement: Given a list of [Airport], collect the distinct feature tags of every aircraft across all
  * airports, sorted alphabetically. Two levels of nesting must be flattened: airports into aircraft,
  * and aircraft into feature tags.

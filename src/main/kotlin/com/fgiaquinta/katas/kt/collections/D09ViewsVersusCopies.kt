@@ -12,6 +12,10 @@ class Views(
 /**
  * Exercise D09 (Kotlin twin) — Views versus copies.
  *
+ * Story: Ingrid plans maintenance. She keeps several lists derived from the registration list: some are
+ * meant to follow it as aircraft come and go, one is meant to stay frozen for the audit. Nobody remembers
+ * which is which; the wrong one changed overnight and the auditor's count no longer matches.
+ *
  * Statement: Given a mutable list of registrations (at least two elements), build six collections from
  * it and return them in a [Views]: a read-only List typed view of the same list, an independent copy,
  * a java.util.List.of copy, the view of its first two elements, a list over a new array holding the

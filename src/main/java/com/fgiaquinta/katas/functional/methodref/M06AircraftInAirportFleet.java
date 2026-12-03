@@ -8,6 +8,11 @@ import java.util.List;
 /**
  * Exercise M06 — Aircraft in airport fleet.
  *
+ * <h2>Story</h2>
+ * Aisha is a gate agent. Operations hands her a list of candidate aircraft for a swap, and only those that
+ * belong to her airport's fleet are any use. She checks each one by eye; yesterday she accepted one parked
+ * 400 km away and the flight left three hours late.
+ *
  * <h2>Statement</h2>
  * Keep only the candidates that belong to the airport fleet, in input order. A bound instance method
  * reference on the airport fleet is REQUIRED as the predicate; a lambda is not accepted.

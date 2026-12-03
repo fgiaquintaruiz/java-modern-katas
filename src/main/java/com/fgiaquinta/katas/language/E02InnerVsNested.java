@@ -5,6 +5,11 @@ import java.util.List;
 /**
  * Exercise E02 — Static nested versus inner class.
  *
+ * <h2>Story</h2>
+ * Noor is a junior developer on the dispatch tools. The fleet office service grows in memory until it is
+ * restarted every night. Some small helpers that look independent are quietly holding on to the whole
+ * office that created them, and she cannot tell which. Each restart interrupts bookings in progress.
+ *
  * <h2>Statement</h2>
  * Given a class, return a {@link Shape} saying whether it holds a hidden reference to an enclosing
  * instance, and the parameter types of its first declared constructor. Use {@link Nested} and

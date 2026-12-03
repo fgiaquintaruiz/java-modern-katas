@@ -6,6 +6,10 @@ class Holder
 /**
  * Exercise E01 (Kotlin twin) — final three ways.
  *
+ * Story: Noor is a junior developer on the dispatch tools. She marked a registration list as fixed and
+ * assumed nobody could change it; a colleague's code added an aircraft to it anyway, and the night manifest
+ * showed a registration that was never assigned. She needs to know what her marking actually promised.
+ *
  * Statement: Design [Holder] and implement [hold]: the holder keeps the given list, as it is, in a
  * property named `registrations`, declares a method `describe(): String`, and exposes a compile-time
  * constant `CAPACITY` in its companion object.

@@ -8,6 +8,11 @@ import java.util.Optional;
 /**
  * Exercise C04 — Longest Charter.
  *
+ * <h2>Story</h2>
+ * Lucía runs night dispatch. Crew duty limits depend on the longest charter on the board, and she finds it
+ * by scanning the list. When two are equally long the one listed first is the one that counts; last week
+ * she picked the other and the wrong crew was stood down.
+ *
  * <h2>Statement</h2>
  * Given a list of {@link Charter}, return the one with the greatest {@code days()}, wrapped in an
  * {@link Optional}.

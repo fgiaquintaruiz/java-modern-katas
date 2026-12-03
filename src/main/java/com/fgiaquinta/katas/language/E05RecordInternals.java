@@ -5,6 +5,11 @@ import java.math.BigDecimal;
 /**
  * Exercise E05 — Record internals.
  *
+ * <h2>Story</h2>
+ * Noor is a junior developer on the dispatch tools. One quote reached a customer with a negative price, and
+ * another failed to match its route because of a stray space around the code. Both came from the same small
+ * value type, which accepts whatever it is given. Customer care spent a morning apologising.
+ *
  * <h2>Statement</h2>
  * Complete {@link Quote} with a compact constructor, then implement {@link #quote} to build one. A negative
  * price is rejected, a zero price is accepted, and the route is stored without surrounding whitespace.

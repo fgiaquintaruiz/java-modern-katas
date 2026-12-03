@@ -9,6 +9,11 @@ import java.util.stream.Collectors;
 /**
  * Exercise A05 — Charter extra lines.
  *
+ * <h2>Story</h2>
+ * Henrik is the finance controller. An invoice must show one line for each extra on each charter, and today
+ * he retypes them from the booking screen. Last month a catering line was left out, the invoice went out
+ * wrong and the customer disputed the whole bill.
+ *
  * <h2>Statement</h2>
  * Given a list of {@link Charter}, produce one formatted line per extra attached to each charter,
  * using the format {@code "<charterId>:<extraName>"}. A charter with no extras contributes no lines

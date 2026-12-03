@@ -9,6 +9,11 @@ import java.util.List;
 /**
  * Exercise A06 — Upgrade candidates.
  *
+ * <h2>Story</h2>
+ * Tomás leads customer care. When a customer asks for something better than the aircraft they chartered, he
+ * checks the departure airport's fleet by eye for anything of a higher category. He misses options, and
+ * upgrades that were there to be sold go unsold.
+ *
  * <h2>Statement</h2>
  * Given a list of {@link Charter}, for each charter consider every aircraft in the origin airport's
  * fleet and collect those whose {@link AircraftCategory} tier is strictly higher than the tier of

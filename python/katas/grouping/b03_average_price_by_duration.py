@@ -1,5 +1,10 @@
 """Exercise B03 (Python twin), Average price of long vs. short charters.
 
+Story: Marco is the revenue analyst. He wants to know whether long charters
+earn more on average than short ones, for a cut-off in days that he keeps
+changing. Each time he splits a spreadsheet into two piles and averages them by
+hand; the pricing review is on Friday and he has no number he trusts.
+
 Statement: Given a list of Charter and a minimum number of days ``min_days``,
 split charters into "long" (key ``True``, ``days() >= min_days``) and "short"
 (key ``False``) groups. Return a dict from bool to the average ``total_price``

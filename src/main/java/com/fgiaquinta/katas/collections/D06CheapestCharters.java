@@ -8,6 +8,11 @@ import java.util.PriorityQueue;
 /**
  * Exercise D06 — The k cheapest charters.
  *
+ * <h2>Story</h2>
+ * Tomás leads customer care. A customer wants the few cheapest charters on offer, cheapest first. Tomás
+ * orders the whole catalogue on a slow terminal every time, the call stalls, and by the time he has three
+ * options the customer has booked elsewhere.
+ *
  * <h2>Statement</h2>
  * Return a queue holding the {@code k} charters with the lowest total price, so that polling it yields
  * them from cheapest to most expensive. If there are fewer than {@code k} charters, the queue holds all

@@ -1,5 +1,10 @@
 """Exercise E03 (Python twin), Initialisation order.
 
+Story: Noor is a junior developer on the dispatch tools. The first charter of
+the day was created with an empty default, because a value was used before the
+code that sets it had run. She cannot say in which order the pieces of her
+class execute, and dispatch will not accept the release until she can.
+
 Statement: Write, in this module, a module-level statement and a small dataclass
 with a field ``default_factory`` and a ``__post_init__``, each recording its
 name in a shared log. ``initialisation_order`` logs "before" first, then creates

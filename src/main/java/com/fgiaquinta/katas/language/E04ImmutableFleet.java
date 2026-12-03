@@ -7,6 +7,11 @@ import java.util.List;
 /**
  * Exercise E04 — Immutable class by hand.
  *
+ * <h2>Story</h2>
+ * Noor is a junior developer on the dispatch tools. Her fleet object is handed to three screens. One of
+ * them added an aircraft to the list it was given, the other two then showed an aircraft the airline does
+ * not own, and a customer was quoted for it.
+ *
  * <h2>Statement</h2>
  * Make {@link Fleet} immutable without using a record, then implement {@link #create}. Changing the list
  * passed to the constructor, or the list returned by {@code aircraft()}, must never change the fleet.

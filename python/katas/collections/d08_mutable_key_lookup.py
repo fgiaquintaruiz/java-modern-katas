@@ -1,5 +1,10 @@
 """Exercise D08 (Python twin), Lookup after a key mutates.
 
+Story: Lucía runs night dispatch. A route is registered on the dispatch board,
+then its code is changed after a schedule revision. From that moment the board
+says the route is not registered, although she can see it on the screen, and a
+departure is held while she proves it exists.
+
 Statement: Register a MutableRoute in a set, then rename the route to
 ``new_code``. Return whether the registry still finds the route after the
 rename. The route must end up renamed, and the answer must be ``True``.

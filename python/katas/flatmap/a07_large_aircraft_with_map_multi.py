@@ -1,5 +1,10 @@
 """Exercise A07 (Python twin), Large aircraft with a push-style generator.
 
+Story: Aisha is a gate agent. A group booking grew overnight and she needs
+every aircraft, across all airports, with at least a given number of seats. She
+checks airport by airport on a slow terminal while the group stands at the
+gate, and the departure slot is about to slip.
+
 Statement: Given a list of Airport and a minimum seat count, return every
 aircraft across all airports whose ``seats`` is greater than or equal to
 ``min_seats``. Java solves this with ``mapMulti``; the Python twin MUST be built

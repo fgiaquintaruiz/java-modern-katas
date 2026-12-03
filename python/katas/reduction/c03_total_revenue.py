@@ -1,5 +1,9 @@
 """Exercise C03 (Python twin), Total Revenue.
 
+Story: Henrik is the finance controller. At month end he needs the total
+charter revenue to the cent. The spreadsheet he inherited gives a figure a few
+cents away from the ledger, and he cannot close the books until the two agree.
+
 Statement: Given a list of Charter, return the sum of their ``total_price`` as
 a ``Decimal``. An empty list sums to ``Decimal("0")``.
 

@@ -9,6 +9,11 @@ import java.util.Optional;
 /**
  * Exercise D04 — Departure neighbours.
  *
+ * <h2>Story</h2>
+ * Aisha is a gate agent. A passenger arrives at her desk and asks what leaves next and what they have just
+ * missed. The schedule on her screen is in no particular order, so she scans all of it; the queue grows,
+ * and one passenger missed a departure that was ten minutes away.
+ *
  * <h2>Statement</h2>
  * Given a departure schedule (departure time to charter, in no particular order) and a time, return the
  * first charter departing at or after that time and the last charter departing strictly before it.

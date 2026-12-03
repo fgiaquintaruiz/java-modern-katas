@@ -1,5 +1,10 @@
 """Exercise B05 (Python twin), Highest daily rate aircraft per category.
 
+Story: Marco is the revenue analyst. For the new brochure, marketing wants the
+aircraft with the highest daily rate in each category. He looks through the
+rate sheet by eye, and when two aircraft share the top rate nobody agrees which
+one goes in. The last brochure was printed with the wrong one.
+
 Statement: Given a list of Aircraft, return a dict from each AircraftCategory
 present in the list to the aircraft with the highest ``daily_rate`` within that
 category. On a tie the first aircraft in encounter order wins.

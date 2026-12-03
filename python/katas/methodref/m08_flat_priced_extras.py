@@ -1,5 +1,9 @@
 """Exercise M08 (Python twin), Flat priced extras.
 
+Story: Henrik is the finance controller. A promotion sets one flat price for a
+whole list of extras. He creates each priced extra by hand in the catalogue,
+and a typo left champagne at 5 instead of 50 for a week before anyone noticed.
+
 Statement: Build one ``Extra`` per name, all with the given price, and return
 them as a list in input order (a list plays the role of the Java array).
 ``functools.partial(Extra, price=price)`` as the one-argument factory passed

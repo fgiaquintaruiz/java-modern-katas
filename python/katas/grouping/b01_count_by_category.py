@@ -1,5 +1,10 @@
 """Exercise B01 (Python twin), Count aircraft by category.
 
+Story: Marco is the revenue analyst. Every Monday the commercial director asks
+how many aircraft the airline has in each category. Marco counts them with
+tally marks from the fleet list; last week he was off by one and the capacity
+plan was built on his number.
+
 Statement: Given a list of Aircraft, return a dict from each AircraftCategory
 present in the list to the count of aircraft in that category. Categories with
 no aircraft are absent from the result.

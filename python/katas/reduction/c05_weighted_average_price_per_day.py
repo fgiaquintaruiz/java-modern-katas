@@ -1,5 +1,10 @@
 """Exercise C05 (Python twin), Weighted Average Price Per Day.
 
+Story: Marco is the revenue analyst. The board wants the average price per
+charter day, to two decimals. He averaged each charter's own daily price, a
+single one-day charter distorted the result, and the board pack went out with a
+number he had to correct in front of everyone.
+
 Statement: Given a list of Charter, compute the sum of all ``total_price``
 divided by the sum of all ``days()``, quantized to two decimal places with
 ``ROUND_HALF_UP``. An empty list returns ``Decimal("0.00")``. The computation

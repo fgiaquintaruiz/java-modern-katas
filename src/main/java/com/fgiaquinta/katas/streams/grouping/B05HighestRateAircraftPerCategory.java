@@ -9,6 +9,11 @@ import java.util.Map;
 /**
  * Exercise B05 — Highest daily rate aircraft per category.
  *
+ * <h2>Story</h2>
+ * Marco is the revenue analyst. For the new brochure, marketing wants the aircraft with the highest daily
+ * rate in each category. He looks through the rate sheet by eye, and when two aircraft share the top rate
+ * nobody agrees which one goes in. The last brochure was printed with the wrong one.
+ *
  * <h2>Statement</h2>
  * Given a list of {@link Aircraft}, return a {@link Map} from each {@link AircraftCategory} present
  * in the list to the aircraft with the highest {@code dailyRate} within that category.

@@ -5,6 +5,11 @@ import java.util.List;
 /**
  * Exercise D09 — Views versus copies.
  *
+ * <h2>Story</h2>
+ * Ingrid plans maintenance. She keeps several lists derived from the registration list: some are meant to
+ * follow it as aircraft come and go, one is meant to stay frozen for the audit. Nobody remembers which is
+ * which; the wrong one changed overnight and the auditor's count no longer matches.
+ *
  * <h2>Statement</h2>
  * Given a mutable list of registrations (at least two elements), build five collections from it and
  * return them in a {@link Views}: a read-only wrapper of the list, an independent immutable copy, the

@@ -5,6 +5,11 @@ import java.util.Objects;
 /**
  * Exercise D08 — Lookup after a key mutates.
  *
+ * <h2>Story</h2>
+ * Lucía runs night dispatch. A route is registered on the dispatch board, then its code is changed after a
+ * schedule revision. From that moment the board says the route is not registered, although she can see it
+ * on the screen, and a departure is held while she proves it exists.
+ *
  * <h2>Statement</h2>
  * Register a {@link MutableRoute} in a hash-based set, then rename the route to {@code newCode}. Return
  * whether the registry still finds the route after the rename. The route must end up renamed, and the

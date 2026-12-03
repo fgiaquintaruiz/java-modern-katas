@@ -12,6 +12,10 @@ sealed interface CharterStatus {
 /**
  * Exercise E06 (Kotlin twin) — Sealed hierarchy and `when`.
  *
+ * Story: Noor is a junior developer on the dispatch tools. The departure board builds its status line from
+ * the charter's status: scheduled, delayed or cancelled. When a new kind of status was added last year
+ * nobody updated the text, and the board showed nothing for those flights until passengers complained.
+ *
  * Statement: Describe a [CharterStatus] with a `when` expression and no `else` branch. Scheduled gives
  * "Scheduled R1" (the charter id), Delayed gives "Delayed 15 min", or "Heavily delayed 90 min" from 60
  * minutes up, Cancelled gives "Cancelled: weather", and the Boarding object gives "Boarding".

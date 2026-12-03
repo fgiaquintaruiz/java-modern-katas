@@ -6,6 +6,11 @@ import java.util.Optional;
 /**
  * Exercise M02 — Largest reading.
  *
+ * <h2>Story</h2>
+ * Ingrid plans maintenance. Each aircraft sends flight-hours readings and the next inspection is set by the
+ * largest one. She hunts for it by eye, and an aircraft that sent no readings at all left her with a blank
+ * form and no rule for it. An inspection was nearly missed.
+ *
  * <h2>Statement</h2>
  * Return the largest flight-hours reading, or an empty {@code Optional} when there are none. A static
  * method reference to a two-argument method is REQUIRED as the reducer; a lambda is not accepted.

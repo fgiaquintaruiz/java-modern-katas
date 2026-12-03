@@ -1,5 +1,11 @@
 """Exercise E06 (Python twin), Closed union and structural pattern matching.
 
+Story: Noor is a junior developer on the dispatch tools. The departure board
+builds its status line from the charter's status: scheduled, delayed or
+cancelled. When a new kind of status was added last year nobody updated the
+text, and the board showed nothing for those flights until passengers
+complained.
+
 Statement: Describe a ``Status`` with a ``match`` statement over class patterns
 and a final ``case _`` that calls ``typing.assert_never``. Scheduled gives
 ``"Scheduled R1"`` (the charter id), Delayed gives ``"Delayed 15 min"``, or

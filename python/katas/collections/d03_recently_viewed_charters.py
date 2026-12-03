@@ -1,5 +1,10 @@
 """Exercise D03 (Python twin), Recently viewed charters.
 
+Story: Tomás leads customer care. The booking screen should show the last few
+charters an agent looked at, without repeats and with the newest last. Today
+agents keep sticky notes; one reopened the wrong charter from an old note and
+changed another customer's booking.
+
 Statement: A screen remembers the last ``capacity`` distinct charters a user
 viewed. Given the sequence of views, return the charter ids from least to
 most recently viewed. Viewing a charter again makes it the most recent; when

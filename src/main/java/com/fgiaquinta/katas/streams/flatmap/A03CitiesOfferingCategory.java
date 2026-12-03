@@ -10,6 +10,11 @@ import java.util.stream.Collectors;
 /**
  * Exercise A03 — Cities offering a category.
  *
+ * <h2>Story</h2>
+ * Tomás leads customer care. A customer on the phone wants a given category of aircraft and asks which
+ * cities can supply one. Tomás scrolls through every airport's fleet while the customer holds, and a city
+ * with two airports comes up twice. Calls drag on and some customers hang up.
+ *
  * <h2>Statement</h2>
  * Given a list of {@link Airport} and a {@link AircraftCategory}, return the set of city names of
  * airports that have at least one aircraft of that category in their fleet. Two airports sharing the

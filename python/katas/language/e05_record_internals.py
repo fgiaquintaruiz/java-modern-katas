@@ -1,5 +1,10 @@
 """Exercise E05 (Python twin), Dataclass internals.
 
+Story: Noor is a junior developer on the dispatch tools. One quote reached a
+customer with a negative price, and another failed to match its route because
+of a stray space around the code. Both came from the same small value type,
+which accepts whatever it is given. Customer care spent a morning apologising.
+
 Statement: Complete ``Quote`` with the right decorator options and a
 ``__post_init__``, then implement ``quote`` to build one. A negative price is
 rejected with ``ValueError``, a zero price is accepted, and the route is stored

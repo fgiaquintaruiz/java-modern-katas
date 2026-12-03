@@ -8,6 +8,11 @@ import java.util.List;
 /**
  * Exercise A07 — Large aircraft with {@code mapMulti}.
  *
+ * <h2>Story</h2>
+ * Aisha is a gate agent. A group booking grew overnight and she needs every aircraft, across all airports,
+ * with at least a given number of seats. She checks airport by airport on a slow terminal while the group
+ * stands at the gate, and the departure slot is about to slip.
+ *
  * <h2>Statement</h2>
  * Given a list of {@link Airport} and a minimum seat count, return every aircraft across all airports
  * whose {@code seats} is greater than or equal to {@code minSeats}. This exercise MUST be implemented

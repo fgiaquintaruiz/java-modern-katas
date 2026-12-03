@@ -1,5 +1,10 @@
 """Exercise C02 (Python twin), Charter Duration Stats.
 
+Story: Lucía runs night dispatch. For crew rostering she needs to know how many
+charters there are, how many days they add up to, the shortest, the longest and
+the average. She works out each figure separately from the same list, and the
+roster is published late every week.
+
 Statement: Given a list of Charter, compute summary statistics (count, sum,
 min, average, max) of ``days()`` across all charters in a single pass, returned
 as a LongSummaryStatistics. There is no ``java.util.LongSummaryStatistics`` in

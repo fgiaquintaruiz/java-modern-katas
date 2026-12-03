@@ -1,5 +1,10 @@
 """Exercise M04 (Python twin), Aircraft by daily rate.
 
+Story: Tomás leads customer care. A customer on a budget asks for the options
+from the cheapest daily rate upwards. Tomás reorders the shared fleet list on
+screen, which scrambles it for everyone else on the team, and a colleague
+quoted the wrong aircraft from it.
+
 Statement: Return the aircraft ordered by ascending daily rate, without
 modifying the input. ``operator.attrgetter("daily_rate")`` as the ``key`` of
 ``sorted`` is REQUIRED; a lambda is not accepted.

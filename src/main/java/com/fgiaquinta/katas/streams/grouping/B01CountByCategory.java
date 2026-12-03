@@ -11,6 +11,11 @@ import java.util.stream.Collectors;
 /**
  * Exercise B01 — Count aircraft by category.
  *
+ * <h2>Story</h2>
+ * Marco is the revenue analyst. Every Monday the commercial director asks how many aircraft the airline has
+ * in each category. Marco counts them with tally marks from the fleet list; last week he was off by one and
+ * the capacity plan was built on his number.
+ *
  * <h2>Statement</h2>
  * Given a list of {@link Aircraft}, return a {@link Map} from each {@link AircraftCategory} present
  * in the list to the count of aircraft in that category.
