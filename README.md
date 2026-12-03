@@ -137,6 +137,7 @@ explanation.
 | 2026-11-17 | scaffolding | blocks D (collections) and E (language) added in Java and Kotlin, cheat sheet Collections rows, exercise logs | work mode |
 | 2026-11-18 | D01 BoardingQueue | ArrayDeque as a stack: push moves the head index, ring buffer, iteration from head gives LIFO | solved alone; subList().reversed() detour reverted; principle: Liskov after one miss ([log](docs/log/collections-d01-boarding-queue.md)) |
 | 2026-11-26 | scaffolding | Python twins of all 46 exercises under python/ (pytest, dataclass domain), Python sheet and Collections column in the cheat sheet; daily order becomes Python, Java, Kotlin twin, principles | work mode |
+| 2026-12-03 | Python A01 all_registrations | Two `for` clauses in one comprehension as flattening; eager list; no `return` gives `None` | first Python exercise; solved on attempt 4 after one hint; principle: pure function after two misses ([log](docs/log/py-flatmap-a01-all-registrations.md)) |
 
 ## Deliverables for October
 
