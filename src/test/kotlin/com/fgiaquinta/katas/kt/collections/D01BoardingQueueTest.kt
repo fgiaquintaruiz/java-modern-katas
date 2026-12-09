@@ -44,7 +44,7 @@ class D01BoardingQueueTest {
         val result = lastBoardedFirst(listOf("Ana", "Bea", "Carlos"), 2)
 
         // kotlin.collections.ArrayDeque is a MutableList: index access works, java.util.ArrayDeque has none.
-        assertThat(result).isInstanceOf(kotlin.collections.ArrayDeque::class.java)
+        assertThat(result).isInstanceOf(ArrayDeque::class.java)
         assertThat(result[0]).isEqualTo("Carlos")
         assertThat(result[1]).isEqualTo("Bea")
     }
