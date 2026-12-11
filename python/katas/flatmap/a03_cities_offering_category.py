@@ -15,13 +15,29 @@ short-circuiting predicate, it stops at the first aircraft that matches; a set
 comprehension collapses duplicate cities through hash and equality; no
 flattening here, because the city lives on the airport, not on the aircraft.
 
-Internals: TODO: fill after solving.
+Internals:
+1. ``any`` with the generator iterates over the aircraft and, as soon as it
+   finds one with the matching category, it stops and returns control to the
+   outer loop. Each item it receives is a boolean, one per aircraft, made only
+   when ``any`` asks for it; with square brackets the whole list of booleans
+   would be created first and then handed to ``any``.
+2. The curly braces build the set directly, with no list in between.
+3. When the second Madrid arrives at the set, it does the hash code and, since
+   a value is already there, also the equals, and it rejects the second Madrid.
 
-Anchor: TODO: your own image, written by you.
+Anchor: Open the big airport box and look into the aircraft boxes for the
+category; the person looking stops as soon as the first matching one is found,
+and the city on the airport box is written down on a table. With the next
+airport the loop starts again, and the person at the table compares the Madrid
+on the box with the Madrid on the table and does not add another, so the table
+stays with one Madrid.
+
+Log: ``docs/log/py-flatmap-a03-cities-offering-category.md``
 """
-
 from katas.domain import AircraftCategory, Airport
 
 
 def cities_offering(airports: list[Airport], category: AircraftCategory) -> set[str]:
-    raise NotImplementedError("Not solved yet")
+    return {airport.city for airport in airports
+                if any(aircraft.category == category for aircraft in airport.fleet)}
+

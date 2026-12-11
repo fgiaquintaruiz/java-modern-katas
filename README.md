@@ -140,6 +140,7 @@ explanation.
 | 2026-12-03 | Python A01 all_registrations | Two `for` clauses in one comprehension as flattening; eager list; no `return` gives `None` | first Python exercise; solved on attempt 4 after one hint; principle: pure function after two misses ([log](docs/log/py-flatmap-a01-all-registrations.md)) |
 | 2026-12-09 | Kotlin D01 lastBoardedFirst | `asReversed` view, `asSequence` + `take` lazy, `toCollection` as the only copy; iterator `hasNext` with two stop conditions | comparison: two copies cut to one; iterator protocol told; principle: Decorator vs Adapter after a watered-down re-ask ([log](docs/log/kt-collections-d01-boarding-queue.md)) |
 | 2026-12-10 | Python A02 distinct_features_sorted | three `for` clauses, `set` for repeats, `sorted` as a barrier that returns a new list; three eager containers | solved on attempt 2, no hint; principle: idempotent given after two misses ([log](docs/log/py-flatmap-a02-distinct-features-sorted.md)) |
+| 2026-12-11 | Python A03 cities_offering | set comprehension with an `if`; `any` over a generator expression stops at the first match; booleans made one at a time, no list | shape right on attempt 1, green on attempt 2 after `==` was told; principle: Law of Demeter explained after three misses ([log](docs/log/py-flatmap-a03-cities-offering-category.md)) |
 
 ## Deliverables for October
 
