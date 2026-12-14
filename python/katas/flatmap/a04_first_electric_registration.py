@@ -15,13 +15,27 @@ generator expression with nested ``for`` clauses stays lazy, so the aircraft
 after the match is never read; ``None`` as the Python stand-in for an empty
 Optional; a list comprehension in the same place would read every fleet first.
 
-Internals: TODO: fill after solving.
+Internals:
+1. In the first test the first aircraft arrives at the comparison and fails,
+   so the generator moves on to the second one, which also fails, and then to
+   the third one, which passes. ``next`` only pulls one item, the next item
+   that passes the comparison in the generator it is given, so that becomes
+   the only item it sees, and the fourth aircraft is never compared.
+2. ``None`` gets used when none of the aircraft passes the comparison, as in
+   the second test: it is the default, and since the iterator is exhausted we
+   receive the default value.
 
-Anchor: TODO: your own image, written by you.
+Anchor: I go to a copy shop, hand over a document and ask for a print of only
+the first page that contains the word matrix; the person gives me back the
+copy of that one page, and if nothing is found says "I didn't find anything".
+
+Log: ``docs/log/py-flatmap-a04-first-electric-registration.md``
 """
 
-from katas.domain import Airport
+from katas.domain import Airport, EngineType
 
 
 def first_electric_registration(airports: list[Airport]) -> str | None:
-    raise NotImplementedError("Not solved yet")
+    return next((aircraft.registration
+                 for airport in airports for aircraft in airport.fleet
+                 if aircraft.engine == EngineType.ELECTRIC), None)
