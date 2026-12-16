@@ -143,6 +143,7 @@ explanation.
 | 2026-12-11 | Python A03 cities_offering | set comprehension with an `if`; `any` over a generator expression stops at the first match; booleans made one at a time, no list | shape right on attempt 1, green on attempt 2 after `==` was told; principle: Law of Demeter explained after three misses ([log](docs/log/py-flatmap-a03-cities-offering-category.md)) |
 | 2026-12-14 | Python A04 first_electric_registration | `next(generator, None)` as a single pull; an `if` after the last `for` filters, a conditional expression in front only chooses; the aircraft after the match is never read | green on attempt 4 after a directed hint and one explanation; principle: Iterator on the second try ([log](docs/log/py-flatmap-a04-first-electric-registration.md)) |
 | 2026-12-15 | Python A05 charter_extra_lines | two `for` clauses with an f-string in the front slot; a `for` over an empty list runs zero times, so no filter is needed; over `None` it would raise `TypeError` | green on attempt 2 after the brace rule of f-strings was told; principle: Null object, found in the cheat sheet ([log](docs/log/py-flatmap-a05-charter-extra-lines.md)) |
+| 2026-12-16 | Python A06 upgrade_candidates | an `if` after the last `for` that reads both loop variables; `>` between enum members comes from `__lt__` plus `@total_ordering`, not from the enum; a frozen dataclass compares by value | green on attempt 2 without a hint; principle: Value Object told after two misses ([log](docs/log/py-flatmap-a06-upgrade-candidates.md)) |
 
 ## Deliverables for October
 

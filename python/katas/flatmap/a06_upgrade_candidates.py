@@ -17,9 +17,26 @@ Concepts: a nested comprehension whose ``if`` clause closes over the outer
 charter against a whole fleet; a frozen dataclass as the twin of a record,
 with equality by value.
 
-Internals: TODO: fill after solving.
+Internals:
+1. The outer loop is the charters we receive, and the inner loop is the list
+   of aircraft available in the origin airport. We cross-reference them to
+   get the list of possible upgrade candidates.
+2. The ``if`` compares the category of an aircraft in the origin airport's
+   fleet with the category of the aircraft the passenger has assigned: the
+   left side comes from the origin fleet list, the right side from the
+   passenger's charter. Only when the left one is greater is an ``Upgrade``
+   built.
+3. ``>`` works between two categories because the enum has a special method
+   and a decorator: the special method provides the less-than implementation
+   and the decorator provides the rest. Together they are the same as a
+   ``compareTo`` method, or ``Comparable``, in Java or Kotlin.
 
-Anchor: TODO: your own image, written by you.
+Anchor: A football coach: we receive the players on the pitch, which are the
+assigned aircraft of each charter, and then we look for others that are better
+than that one; if they are better they go on the list, otherwise they are
+discarded.
+
+Log: ``docs/log/py-flatmap-a06-upgrade-candidates.md``
 """
 
 from dataclasses import dataclass
@@ -41,4 +58,7 @@ class Upgrade:
 
 
 def upgrade_candidates(charters: list[Charter]) -> list[Upgrade]:
-    raise NotImplementedError("Not solved yet")
+    return [Upgrade(charter.id, aircraft.registration)
+            for charter in charters
+            for aircraft in charter.origin.fleet
+            if aircraft.category > charter.aircraft.category]
