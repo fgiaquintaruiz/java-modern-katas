@@ -19,13 +19,29 @@ per-airport allocation, the generator frame is the only state; compare with
 ``itertools.chain.from_iterable`` plus ``filter``, which also stays lazy but
 builds the pipeline from two generic pieces instead of one explicit loop.
 
-Internals: TODO: fill after solving.
+Internals: The helper body starts running when the ``list`` call asks it for a
+value. ``yield`` is a lazy mechanism: it hands out a value only when ``list``
+asks, and in the meantime the helper saves its position. ``list`` receives each
+aircraft, and that list is the only collection built.
 
-Anchor: TODO: your own image, written by you.
+Anchor: A warehouse worker: I ask him to hand me the first box and tell him the
+box needs to be of a specific size or colour, and he brings it back. I
+represent the list, the worker represents the yield, and he hands me the box.
+He remembers exactly which part of the aisle and shelf he took that box from.
+The boxes pile up in my truck, which represents the list.
+
+Log: ``docs/log/py-flatmap-a07-large-aircraft-with-map-multi.md``
 """
+from collections.abc import Iterator
 
 from katas.domain import Aircraft, Airport
 
 
 def large_aircraft(airports: list[Airport], min_seats: int) -> list[Aircraft]:
-    raise NotImplementedError("Not solved yet")
+    return list(_get_bigger_aircrafts(airports, min_seats))
+
+def _get_bigger_aircrafts(airports: list[Airport], min_seats: int) -> Iterator[Aircraft]:
+    for airport in airports:
+        for aircraft in airport.fleet:
+            if aircraft.seats >= min_seats:
+                yield aircraft
